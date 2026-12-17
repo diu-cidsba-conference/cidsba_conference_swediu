@@ -27,11 +27,11 @@ jobs:
           node-version: 24
           cache: npm
 
+      # Build here first so a broken commit never reaches the server.
       - run: npm ci
-
       - run: npm run build
 
-      - name: Upload to server
+      - name: Pull, build and reload on the server
         env:
           SSH_KEY: ${{ secrets.DEPLOY_SSH_KEY }}
           KNOWN_HOSTS: ${{ secrets.DEPLOY_KNOWN_HOSTS }}
@@ -39,18 +39,22 @@ jobs:
           SITE_USER: ${{ secrets.DEPLOY_USER }}
           DOMAIN: ${{ secrets.DEPLOY_DOMAIN }}
         run: |
-          # Stop if anything is missing: rsync --delete must never run on the wrong folder.
           : "${SSH_KEY:?secret DEPLOY_SSH_KEY is not set}"
           : "${KNOWN_HOSTS:?secret DEPLOY_KNOWN_HOSTS is not set}"
           : "${HOST:?secret DEPLOY_HOST is not set}"
           : "${SITE_USER:?secret DEPLOY_USER is not set}"
           : "${DOMAIN:?secret DEPLOY_DOMAIN is not set}"
-          test -f out/index.html
 
           install -m 700 -d ~/.ssh
           (umask 077; printf '%s\n' "$SSH_KEY" > ~/.ssh/deploy_key)
           printf '%s\n' "$KNOWN_HOSTS" > ~/.ssh/known_hosts
 
-          rsync -az --delete --exclude .well-known \
-            -e "ssh -i ~/.ssh/deploy_key -o IdentitiesOnly=yes" \
-            out/ "$SITE_USER@$HOST:htdocs/$DOMAIN/"
+          # The CloudPanel site is a Node.js site: nginx proxies to pm2 on port 9003.
+          ssh -i ~/.ssh/deploy_key -o IdentitiesOnly=yes "$SITE_USER@$HOST" "set -e
+            . ~/.nvm/nvm.sh
+            cd ~/htdocs/$DOMAIN
+            git pull --ff-only
+            npm ci --no-audit --no-fund
+            NEXT_TELEMETRY_DISABLED=1 npm run build
+            pm2 startOrReload ecosystem.config.js --update-env
+            pm2 save"
