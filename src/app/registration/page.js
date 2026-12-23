@@ -125,7 +125,7 @@ export default function Registration() {
             Be part of a highly engaging conference experience featuring keynote lectures, research discussion, and international collaboration.
           </p>
           <div className="mt-8 flex justify-center">
-            <a href="mailto:cidsba@diu.edu.bd?subject=CIDSSE%202027%20registration" className="gold-button">
+            <a href="mailto:cidsse@daffodilvarsity.edu.bd?subject=CIDSSE%202027%20registration" className="gold-button">
               Ask about registration <FaArrowRight className="ml-2" aria-hidden />
             </a>
           </div>

@@ -37,7 +37,7 @@ export default function Contact() {
                 </div>
                 <div>
                   <h3 className="text-lg font-bold text-slate-900">Email</h3>
-                  <p className="mt-2 leading-7 text-slate-600">cidsba@diu.edu.bd</p>
+                  <p className="mt-2 leading-7 text-slate-600">cidsse@daffodilvarsity.edu.bd</p>
                 </div>
               </div>
 
@@ -47,7 +47,7 @@ export default function Contact() {
                 </div>
                 <div>
                   <h3 className="text-lg font-bold text-slate-900">Phone</h3>
-                  <p className="mt-2 leading-7 text-slate-600">+880-2-55028693</p>
+                  <p className="mt-2 leading-7 text-slate-600">09617-901212</p>
                 </div>
               </div>
 
@@ -65,7 +65,7 @@ export default function Contact() {
 
           <div className="soft-card p-8 md:p-10">
             <h2 className="text-2xl font-semibold text-slate-900 md:text-3xl">Send a message</h2>
-            <form className="mt-8 space-y-5" action="mailto:cidsba@diu.edu.bd" method="post" encType="text/plain">
+            <form className="mt-8 space-y-5" action="mailto:cidsse@daffodilvarsity.edu.bd" method="post" encType="text/plain">
               <div>
                 <label htmlFor="name" className="mb-2 block text-sm font-semibold text-slate-700">Name</label>
                 <input type="text" id="name" name="Name" required placeholder="Your name" className="w-full rounded-lg border border-slate-200 bg-slate-50 px-4 py-3 text-slate-700 outline-none transition focus:border-sky-400 focus:bg-white" />

@@ -120,7 +120,7 @@ export default function CameraReady() {
               Camera-ready instructions and the submission link will be sent to authors of accepted papers. Questions? Contact the organizers.
             </p>
             <div className="mt-8 flex justify-center">
-              <a href="mailto:cidsba@diu.edu.bd?subject=Camera-ready%20paper" className="gold-button">
+              <a href="mailto:cidsse@daffodilvarsity.edu.bd?subject=Camera-ready%20paper" className="gold-button">
                 Contact the organizers <FaArrowRight className="ml-2" aria-hidden />
               </a>
             </div>

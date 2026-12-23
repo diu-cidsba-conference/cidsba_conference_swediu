@@ -6,8 +6,8 @@ export const conference = {
   start: '2027-11-13T09:00:00+06:00',
   venue: 'Daffodil Smart City (DSC), Birulia, Savar, Dhaka',
   host: 'Department of Software Engineering, Daffodil International University',
-  email: 'cidsba@diu.edu.bd',
-  phone: '+880-2-55028693',
+  email: 'cidsse@daffodilvarsity.edu.bd',
+  phone: '09617-901212',
 };
 
 // iso = end of day (Dhaka) on which the milestone falls.

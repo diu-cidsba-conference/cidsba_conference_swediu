@@ -112,7 +112,7 @@ export default function Submission() {
             </p>
             <div className="mt-8 flex flex-col justify-center gap-4 sm:flex-row">
               <a href="https://www.ieee.org/conferences/publishing/templates.html" target="_blank" rel="noreferrer" className="gold-button">IEEE paper templates</a>
-              <a href="mailto:cidsba@diu.edu.bd?subject=Paper%20submission" className="ghost-light-button">Ask about submission</a>
+              <a href="mailto:cidsse@daffodilvarsity.edu.bd?subject=Paper%20submission" className="ghost-light-button">Ask about submission</a>
             </div>
           </div>
 
