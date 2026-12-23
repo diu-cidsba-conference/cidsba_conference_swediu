@@ -21,7 +21,7 @@ const sections = [
 export default function Downloads() {
   return (
     <>
-      <PageHeader label="Resources" title="Templates & downloads">Files are listed here as soon as they are final.</PageHeader>
+      <PageHeader label="Resources" title="Templates & downloads" />
       <div className="container section max-w-4xl space-y-12">
         {sections.map((s) => (
           <section key={s.title}>
