@@ -1,6 +1,29 @@
-import { FaArrowRight } from 'react-icons/fa';
+import { FaUser, FaUsers, FaGraduationCap, FaGlobe, FaCheckCircle, FaArrowRight } from 'react-icons/fa';
 
 export default function Registration() {
+  const categories = [
+    {
+      icon: <FaGraduationCap className="text-4xl text-sky-700" />,
+      title: 'Student (IEEE Member)',
+      features: ['Conference access', 'Conference kit', 'Lunch & refreshments', 'Certificate'],
+    },
+    {
+      icon: <FaUser className="text-4xl text-sky-700" />,
+      title: 'Regular (IEEE Member)',
+      features: ['Conference access', 'Conference kit', 'Lunch & refreshments', 'Certificate', 'Proceedings'],
+    },
+    {
+      icon: <FaUsers className="text-4xl text-sky-700" />,
+      title: 'Regular (Non-IEEE Member)',
+      features: ['Conference access', 'Conference kit', 'Lunch & refreshments', 'Certificate', 'Proceedings'],
+    },
+    {
+      icon: <FaGlobe className="text-4xl text-sky-700" />,
+      title: 'International Participant',
+      features: ['Conference access', 'Conference kit', 'Lunch & refreshments', 'Certificate', 'Proceedings'],
+    },
+  ];
+
   const steps = [
     'Select the registration category that matches your participation.',
     'Complete the online registration form with your academic and contact details.',
@@ -52,6 +75,27 @@ export default function Registration() {
               </tbody>
             </table>
           </div>
+        </div>
+
+        <div className="mt-12 grid gap-6 lg:grid-cols-4">
+          {categories.map((category) => (
+            <div key={category.title} className="overflow-hidden rounded-lg border border-slate-200 bg-white shadow-none">
+              <div className="bg-[#0b1f4d] p-6 text-center text-white">
+                <div className="mb-4 flex justify-center">{category.icon}</div>
+                <h3 className="text-lg font-bold">{category.title}</h3>
+              </div>
+              <div className="p-6">
+                <ul className="space-y-3 text-sm text-slate-700">
+                  {category.features.map((feature) => (
+                    <li key={feature} className="flex items-center gap-2">
+                      <FaCheckCircle className="text-green-600" />
+                      <span>{feature}</span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            </div>
+          ))}
         </div>
 
         <div className="mx-auto mt-12 max-w-6xl rounded-lg border border-slate-200 bg-white p-8 shadow-none md:p-10">
