@@ -7,6 +7,7 @@ export default function Awards() {
       icon: <FaTrophy className="text-4xl text-amber-500" />,
       title: 'Best Paper Award',
       description: 'Awarded to the paper judged most outstanding in originality, technical quality, and clarity.',
+      confirmed: true,
     },
     {
       icon: <FaMedal className="text-4xl text-sky-600" />,
@@ -53,7 +54,11 @@ export default function Awards() {
         <div className="mx-auto mt-12 max-w-6xl space-y-8">
           <div className="grid gap-6 md:grid-cols-2">
             {awardCategories.map((award) => (
-              <div key={award.title} className="soft-card p-8 md:p-10">
+              <div
+                key={award.title}
+                className={`soft-card p-8 md:p-10 ${award.confirmed ? '' : 'pointer-events-none select-none blur-sm'}`}
+                aria-hidden={award.confirmed ? undefined : true}
+              >
                 <div className="mb-4">{award.icon}</div>
                 <h2 className="text-xl font-bold text-slate-900">{award.title}</h2>
                 <p className="mt-3 leading-7 text-slate-600">{award.description}</p>
@@ -88,12 +93,6 @@ export default function Awards() {
             </div>
           </div>
 
-          <div className="rounded-lg bg-[#0b1f4d] p-8 text-center text-white shadow-none md:p-10">
-            <h2 className="text-2xl font-semibold md:text-3xl">Award details coming soon</h2>
-            <p className="mx-auto mt-4 max-w-2xl text-base leading-7 text-slate-200">
-              The nomination and selection process will be announced closer to the conference.
-            </p>
-          </div>
         </div>
       </div>
     </div>
