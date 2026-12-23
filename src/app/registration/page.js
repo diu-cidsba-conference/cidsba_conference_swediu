@@ -79,8 +79,8 @@ export default function Registration() {
 
         <div className="mt-12 grid gap-6 lg:grid-cols-4">
           {categories.map((category) => (
-            <div key={category.title} className="overflow-hidden rounded-lg border border-slate-200 bg-white shadow-none">
-              <div className="bg-[#0b1f4d] p-6 text-center text-white">
+            <div key={category.title} className="overflow-hidden rounded-lg border border-slate-200 bg-white shadow-none lg:row-span-2 lg:grid lg:grid-rows-subgrid lg:gap-0">
+              <div className="flex flex-col items-center justify-center bg-[#0b1f4d] p-6 text-center text-white">
                 <div className="mb-4 flex justify-center">{category.icon}</div>
                 <h3 className="text-lg font-bold">{category.title}</h3>
               </div>
