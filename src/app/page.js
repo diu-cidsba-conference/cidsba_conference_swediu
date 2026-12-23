@@ -113,7 +113,7 @@ export default function Home() {
       <section aria-labelledby="partners" className="section border-t border-[#e2e5ec] pb-10">
         <div className="container">
           <Head label="Partners" title="Organized with" href="/sponsors" cta="Sponsorship" />
-          <ul className="mt-8 grid grid-cols-2 gap-px border border-[#e2e5ec] bg-[#e2e5ec] md:grid-cols-3 lg:grid-cols-6">
+          <ul className="mt-8 grid grid-cols-2 gap-px border border-[#e2e5ec] bg-[#e2e5ec] md:grid-cols-3 lg:grid-cols-5">
             {partners.map(({ name, logo, short }) => (
               <li key={name} className="flex h-32 flex-col items-center justify-center gap-2 bg-white p-4 text-center">
                 {logo ? <img src={logo} alt="" loading="lazy" className="max-h-16 max-w-full object-contain" />

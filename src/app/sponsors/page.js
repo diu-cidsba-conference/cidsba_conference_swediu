@@ -1,5 +1,5 @@
 import PageHeader from '@/components/PageHeader';
-import { partners, host, technical, conference } from '@/data/site';
+import { partners, host, conference } from '@/data/site'; // add `technical` back to show the IEEE CIS card
 import { platinumSponsors, goldSponsors, silverSponsors, bronzeSponsors } from '@/data/sponsors';
 import { FaEye, FaHandshake, FaAward, FaExternalLinkAlt } from 'react-icons/fa';
 
@@ -48,18 +48,20 @@ export default function Sponsors() {
       </PageHeader>
       <div className="container section space-y-16">
         <section aria-labelledby="lead">
-          <h2 id="lead" className="border-b-2 border-[#f5b800] pb-2 text-2xl font-semibold">Host &amp; technical support</h2>
-          <div className="mt-6 grid gap-px border border-[#e2e5ec] bg-[#e2e5ec] md:grid-cols-2">
+          <h2 id="lead" className="border-b-2 border-[#f5b800] pb-2 text-2xl font-semibold">Host</h2>
+          <div className="mt-6 grid gap-px border border-[#e2e5ec] bg-[#e2e5ec]">
             <a href={host.url} target="_blank" rel="noreferrer" className="group flex min-h-[220px] flex-col items-center justify-center gap-4 bg-white p-8 text-center hover:bg-[#f4f6fa]">
               <img src={host.logo} alt="" className="max-h-24 object-contain" />
               <span className="font-mono text-xs uppercase tracking-wider text-[#1a5aa6]">{host.role}</span>
               <span className="text-xl font-semibold">{host.name} <FaExternalLinkAlt className="ml-1 inline text-xs opacity-60" aria-hidden /></span>
             </a>
+            {/* IEEE CIS technical-support card hidden for now.
             <a href={technical.url} target="_blank" rel="noreferrer" className="group flex min-h-[220px] flex-col items-center justify-center gap-4 bg-white p-8 text-center hover:bg-[#f4f6fa]">
               <span className="font-serif text-5xl font-semibold text-[#1a5aa6]">{technical.short}</span>
               <span className="font-mono text-xs uppercase tracking-wider text-[#1a5aa6]">{technical.role}</span>
               <span className="text-xl font-semibold">{technical.name} <FaExternalLinkAlt className="ml-1 inline text-xs opacity-60" aria-hidden /></span>
             </a>
+            */}
           </div>
         </section>
 

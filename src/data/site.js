@@ -32,7 +32,7 @@ export const host = { name: 'Daffodil International University', role: 'Host uni
 export const technical = { name: 'IEEE Computational Intelligence Society', short: 'IEEE CIS', role: 'Technical support', url: 'https://cis.ieee.org' };
 
 export const partners = [
-  { name: 'IEEE Computational Intelligence Society', short: 'IEEE CIS' },
+  // { name: 'IEEE Computational Intelligence Society', short: 'IEEE CIS' }, // hidden for now
   { name: 'AI Task Force', logo: '/images/partners/ai-task-force.png' },
   { name: 'Department of Software Engineering, DIU', logo: '/images/partners/swe-dept.png' },
   { name: 'Data Science Lab, DIU', logo: '/images/partners/data-science-lab.png' },
