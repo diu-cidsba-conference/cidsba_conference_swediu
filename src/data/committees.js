@@ -1,7 +1,5 @@
 // All entries below are sourced from the official CIDSSE committee list PDF.
 // The PDF is treated as ground truth for names, titles, and affiliations.
-// Empty { name: "", institution: "" } rows are placeholders for committees
-// where the PDF has not yet listed names — fill them in once confirmed.
 
 export const patronData = {
   chiefPatron: {
@@ -75,11 +73,6 @@ export const conferenceChairs = [
   {
     name: "Professor Dr. Muhammad Firoz Mridha",
     institution: "American International University-Bangladesh (AIUB), Bangladesh"
-  },
-  {
-    // "Outside" row in the PDF — no name given yet.
-    name: "",
-    institution: ""
   }
 ];
 
@@ -89,7 +82,7 @@ export const conferenceCoChairs = [
     institution: "Daffodil International University (DIU), Bangladesh"
   },
   {
-    name: "Prof. Dr. Bimal Chandra Das",
+    name: "Prof. Dr. Fernaz Narin Nur",
     institution: "Daffodil International University (DIU), Bangladesh"
   },
   {
@@ -104,7 +97,7 @@ export const organizingChairs = [
     institution: "Daffodil International University (DIU), Bangladesh"
   },
   {
-    name: "Dr. Kamrul Islam Shahin",
+    name: "Dr. Md Fazla Elahe",
     institution: "Daffodil International University (DIU), Bangladesh"
   },
   {
@@ -126,7 +119,7 @@ export const organizingCoChairs = [
 
 export const organizingSecretaries = [
   {
-    name: "Dr. Md. Fazla Elahe",
+    name: "Dr. Kamrul Islam Shahin",
     institution: "Daffodil International University (DIU), Bangladesh"
   },
   {
@@ -150,7 +143,7 @@ export const technicalChairs = [
   },
   {
     name: "Dr. Md. Rajibul Islam",
-    institution: "Educational Activity Coordinator, IEEE CIS BDC | Bangladesh University of Business and Technology (BUBT)"
+    institution: "Bangladesh University of Business and Technology (BUBT), Bangladesh"
   }
 ];
 
@@ -160,7 +153,6 @@ export const technicalCoChairs = [
     institution: "Daffodil International University (DIU), Bangladesh"
   },
   {
-    // Swapped places with Md. Selim Reza per committee update PDF.
     name: "Md. Shohel Arman",
     institution: "Daffodil International University (DIU), Bangladesh"
   },
@@ -169,13 +161,28 @@ export const technicalCoChairs = [
     institution: "Daffodil International University (DIU), Bangladesh"
   },
   {
-    // Replaces Dr. Mohammad Kamal Hossain Foraji per amendment PDF.
     name: "Md. Selim Reza",
+    institution: "Daffodil International University (DIU), Bangladesh"
+  },
+  {
+    name: "Dr. Md Kaimujjaman",
+    institution: "Daffodil International University (DIU), Bangladesh"
+  },
+  {
+    name: "Dr. Jannat Amrin Luna",
     institution: "Daffodil International University (DIU), Bangladesh"
   }
 ];
 
 export const technicalSecretaries = [
+  {
+    name: "Dr. Kamal Uddin Saker",
+    institution: "Daffodil International University (DIU), Bangladesh"
+  },
+  {
+    name: "Dr. A K M Ahasan Habib",
+    institution: "Daffodil International University (DIU), Bangladesh"
+  },
   {
     name: "Dr. Marzia Ahmed",
     institution: "Daffodil International University (DIU), Bangladesh"
@@ -246,6 +253,18 @@ export const registrationChairs = [
 
 export const registrationCoChairs = [
   {
+    name: "Ayesha Siddika",
+    institution: "Daffodil International University (DIU), Bangladesh"
+  },
+  {
+    name: "Md. Shafak Shahriar Sozol",
+    institution: "Daffodil International University (DIU), Bangladesh"
+  },
+  {
+    name: "Ahamad Nokib Mozumder",
+    institution: "Daffodil International University (DIU), Bangladesh"
+  },
+  {
     name: "Mr. Md. Suhag Ali",
     institution: "Daffodil International University (DIU), Bangladesh"
   },
@@ -266,6 +285,10 @@ export const registrationCoChairs = [
 export const publicityChairs = [
   {
     name: "Professor Dr. Mohammad Mobarak Hossain",
+    institution: "Daffodil International University (DIU), Bangladesh"
+  },
+  {
+    name: "Md. Hasan Imam Bijoy",
     institution: "Daffodil International University (DIU), Bangladesh"
   },
   {
@@ -290,11 +313,6 @@ export const publicationChairs = [
   {
     name: "Md Mohsin Kabir",
     institution: "Mälardalens University, Sweden"
-  },
-  {
-    // "Outside" row in the PDF — no name given yet.
-    name: "",
-    institution: ""
   }
 ];
 
