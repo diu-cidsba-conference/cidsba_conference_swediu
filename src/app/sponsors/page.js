@@ -44,7 +44,7 @@ export default function Sponsors() {
   return (
     <>
       <PageHeader label="Partners" title="Partners & sponsorship">
-        The organizations behind CIDSSE 2028, and how to join them.
+        The organizations behind CIDSSE 2027, and how to join them.
       </PageHeader>
       <div className="container section space-y-16">
         <section aria-labelledby="lead">

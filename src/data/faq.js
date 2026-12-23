@@ -3,12 +3,12 @@ export const faqs = [
     category: "General",
     questions: [
       {
-        question: "What is CIDSSE 2028?",
-        answer: "CIDSSE 2028 is the IEEE International Conference on Computational Intelligence, Data Science and Software Engineering, organized by the Department of Software Engineering at Daffodil International University, Bangladesh."
+        question: "What is CIDSSE 2027?",
+        answer: "CIDSSE 2027 is the IEEE International Conference on Computational Intelligence, Data Science and Software Engineering, organized by the Department of Software Engineering at Daffodil International University, Bangladesh."
       },
       {
         question: "When and where will the conference be held?",
-        answer: "The conference will be held at Daffodil International University, Dhaka, Bangladesh. The conference dates are 28-29 January 2028."
+        answer: "The conference will be held at Daffodil Smart City (DSC), Birulia, Savar, Dhaka, Bangladesh, on 13–14 November 2027."
       },
       {
         question: "Who can attend the conference?",
@@ -21,7 +21,7 @@ export const faqs = [
     questions: [
       {
         question: "What is the submission deadline?",
-        answer: "The paper submission deadline will be announced soon. Please check the Important Dates section regularly for updates."
+        answer: "The paper submission deadline is 10 June 2027. See the Important Dates section for all milestones."
       },
       {
         question: "What format should I use for my paper?",

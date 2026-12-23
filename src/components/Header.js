@@ -45,8 +45,8 @@ export default function Header() {
     <header ref={ref} className="sticky top-0 z-50 border-b border-[#e2e5ec] bg-white">
       <nav aria-label="Main" className="container">
         <div className="flex h-[72px] items-center justify-between gap-4">
-          <Link href="/" className="flex shrink-0 items-center" aria-label="CIDSSE 2028 home">
-            <img src="/images/ConferenceLogo.png" alt="CIDSSE 2028" className="h-12 w-auto md:h-14" />
+          <Link href="/" className="flex shrink-0 items-center" aria-label="CIDSSE 2027 home">
+            <img src="/images/ConferenceLogo.png" alt="CIDSSE 2027" className="h-12 w-auto md:h-14" />
           </Link>
 
           <ul className="hidden items-center gap-0.5 lg:flex">

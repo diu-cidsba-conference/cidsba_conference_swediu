@@ -25,7 +25,7 @@ export default function Contact() {
                   <p className="mt-2 leading-7 text-slate-600">
                     Department of Software Engineering<br />
                     Daffodil International University<br />
-                    Daffodil Smart City, Birulia<br />
+                    Daffodil Smart City (DSC), Birulia, Savar<br />
                     Dhaka-1216, Bangladesh
                   </p>
                 </div>

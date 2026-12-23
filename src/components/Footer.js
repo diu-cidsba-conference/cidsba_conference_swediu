@@ -12,7 +12,7 @@ export default function Footer() {
     <footer className="on-dark bg-[#0b1f4d] text-[#c9d3ea]">
       <div className="container grid gap-10 py-14 lg:grid-cols-[1.3fr_0.8fr_0.8fr_1.2fr]">
         <div>
-          <img src="/images/ConferenceLogo.png" alt="CIDSSE 2028" className="h-20 w-auto rounded bg-white p-2" />
+          <img src="/images/ConferenceLogo.png" alt="CIDSSE 2027" className="h-20 w-auto rounded bg-white p-2" />
           <p className="mt-5 max-w-sm text-sm leading-7">{conference.full}, {conference.datesLabel}. Hosted by Daffodil International University.</p>
         </div>
         {cols.map(([h, links]) => (

@@ -11,7 +11,7 @@ export default function Gallery() {
         <div className="empty-state mx-auto max-w-3xl">
           <FaRegImages className="mx-auto text-4xl text-[#1a5aa6]" aria-hidden />
           <h2 className="mt-5 text-2xl font-semibold">Photos will be added after the conference</h2>
-          <p className="mt-3 text-slate-600">Check back after 29 January 2028.</p>
+          <p className="mt-3 text-slate-600">Check back after 14 November 2027.</p>
         </div>
       </div>
     </>

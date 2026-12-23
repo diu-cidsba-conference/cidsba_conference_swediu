@@ -11,7 +11,7 @@ export default function Speakers() {
   return (
     <>
       <PageHeader label="Speakers" title="Keynote speakers">
-        Researchers from Asia, Europe and North America will anchor the technical programme of CIDSSE 2028.
+        Researchers from Asia, Europe and North America will anchor the technical programme of CIDSSE 2027.
       </PageHeader>
 
       <div className="border-b border-[#e2e5ec]">

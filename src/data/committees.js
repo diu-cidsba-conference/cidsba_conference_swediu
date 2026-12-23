@@ -223,7 +223,7 @@ export const trackChairs = [
     institution: "Daffodil International University (DIU), Bangladesh"
   },
   {
-    track: "Track 5: Emerging Technologies and Responsible Intelligent Computing",
+    track: "Track 5: Emerging Trends and Innovations in Software Engineering",
     name: "Dr. Mohammad Rezwanul Huq",
     institution: "East West University (EWU), Bangladesh"
   }

@@ -144,7 +144,7 @@ export default function Home() {
       <section className="on-dark bg-[#0b1f4d] py-14 text-white">
         <div className="container flex flex-col gap-6 md:flex-row md:items-center md:justify-between">
           <div className="max-w-2xl">
-            <h2 className="text-3xl font-semibold">Ready to join CIDSSE 2028?</h2>
+            <h2 className="text-3xl font-semibold">Ready to join CIDSSE 2027?</h2>
             <p className="mt-3 text-[#dbe4f5]">Review the author guidelines and submit your paper, or check registration details.</p>
           </div>
           <div className="flex flex-col gap-3 sm:flex-row">

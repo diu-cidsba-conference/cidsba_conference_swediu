@@ -22,7 +22,7 @@ export default function Submission() {
       <div className="container">
         <div className="mx-auto max-w-3xl text-center">
           <span className="section-label">Call for papers</span>
-          <h1 className="section-heading">Submit your research to CIDSSE 2028</h1>
+          <h1 className="section-heading">Submit your research to CIDSSE 2027</h1>
           <p className="section-copy mx-auto">
             Share your original work in computational intelligence, data science, and software engineering with a global network of scholars and practitioners.
           </p>
