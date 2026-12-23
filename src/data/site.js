@@ -8,6 +8,7 @@ export const conference = {
   host: 'Department of Software Engineering, Daffodil International University',
   email: 'cidsse@daffodilvarsity.edu.bd',
   phone: '09617-901212',
+  url: 'http://cidsse.daffodilvarsity.edu.bd',
 };
 
 // iso = end of day (Dhaka) on which the milestone falls.
